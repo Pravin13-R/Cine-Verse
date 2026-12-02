@@ -1,0 +1,9 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <rect width="400" height="600" fill="#1b263b"/>
+  <rect x="110" y="190" width="180" height="130" rx="15" fill="#29364d"/>
+  <path d="M150 230h100v55H150z" fill="#a855f7"/>
+  <path d="M180 240l40 18-40 18z" fill="#ffffff"/>
+  <text x="200" y="370" text-anchor="middle" font-family="Arial" font-size="22" fill="#f8fafc">No Poster</text>
+  <text x="200" y="405" text-anchor="middle" font-family="Arial" font-size="15" fill="#94a3b8">Image unavailable</text>
+</svg>
